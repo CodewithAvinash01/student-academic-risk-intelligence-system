@@ -1,0 +1,17 @@
+Feature,Importance
+num__attendance,0.29941327762290754
+num__study_hours,0.29061346574897673
+num__assignments_completed_pct,0.18922626582282517
+num__previous_grade,0.11145390918129888
+num__past_failures,0.059770705449811834
+cat__family_income_Low,0.005690168353851604
+cat__parental_education_Secondary,0.005661905944774192
+cat__family_income_Medium,0.0053032179299601105
+cat__parental_education_Higher,0.005068835617634019
+cat__extracurricular_No,0.004689340121918969
+cat__family_income_High,0.004676771665786122
+cat__extracurricular_Yes,0.00463199712795929
+cat__parental_education_Primary,0.004294583925003336
+cat__parental_education_none,0.00389420282549161
+cat__internet_access_No,0.0028270801775935796
+cat__internet_access_Yes,0.002784272484207
