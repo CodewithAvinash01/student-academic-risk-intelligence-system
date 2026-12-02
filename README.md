@@ -90,3 +90,31 @@ The dataset contains academic and related attributes such as attendance, study h
 Master of Computer Applications (MCA)
 
 Interested in Data Analytics, Python, and Machine Learning.
+
+## Pre-trained Model
+
+The trained machine learning model is hosted externally on Google Drive because its size exceeds GitHub's 100 MB individual file limit.
+
+**Download Model:** [student_risk_model.pkl](https://drive.google.com/file/d/16qZddN4wgwu4vHPHyTVp4PlBfNDgLDU-/view?usp=sharing)
+
+### Setup Instructions
+
+1. Download the model from the Google Drive link above.
+2. Create a folder named `models` in the project root if it does not already exist.
+3. Place `student_risk_model.pkl` inside the `models` folder.
+
+The expected path is:
+
+`models/student_risk_model.pkl`
+
+4. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+5. Run the application:
+
+```bash
+streamlit run web_app/app.py
+```
